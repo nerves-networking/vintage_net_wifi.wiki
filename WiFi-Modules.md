@@ -15,7 +15,7 @@ WiPi                    | rt2800usb    |                | 2.4 GHz   | Yes      |
 GRiSP 2                 | rtl8188eu    | (A) RTL_81XX   | 2.4 GHz   | No       | No    | No    | See note 1
 Realtek RTL8712U        | r8712u       | (A) RTL_87XX   | 2.4 GHz   | Maybe?   |       |       | 
 Realtek RTL8188CUS      | rtl8192cu    | (A) RTL_81XX   | 2.4 GHz   | Maybe?   | ?     | ?     |
-Realtek RTL8188EU/ETV   | r8188eu      |                | 2.4 GHz   | Maybe?   | ?     | ?     |
+Realtek RTL8188EU/ETV   | r8188eu      | (A) RTL_81XX   | 2.4 GHz   | Maybe?   | ?     | ?     |
 Microchip ATWILC1000    | wilc1000     | BR2_PACKAGE_WILC1000_FIRMWARE | 2.4 GHz   | Yes      | No    |       |
 
 ## Firmware
