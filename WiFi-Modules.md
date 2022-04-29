@@ -12,10 +12,10 @@ Broadcom 43430 (RPi3B)  | brcmfmac     | (B)            | 2.4 GHz   | Yes      |
 Broadcom 43455 (RPi3B+) | brcmfmac     | (B)            | 2.4/5 GHz | Yes      | No*   | No    | See note 2
 WiLink WL1835 (BBGW)    | wl18xx       | (A) TI_WL18XX  | 2.4 GHz   | ?        |       | Yes   | 
 WiPi                    | rt2800usb    |                | 2.4 GHz   | Yes      |       |       | 
-GRiSP 2                 | rtl8188eu    | (A) RTL_81XX   | 2.4 GHz   | No       | No    | No    | See note 1
+GRiSP 2                 | r8188eu      | (A) RTL_81XX   | 2.4 GHz   | No       | No    | No    | WEXT. See note 1
 Realtek RTL8712U        | r8712u       | (A) RTL_87XX   | 2.4 GHz   | Maybe?   |       |       | 
-Realtek RTL8188CUS      | rtl8192cu    | (A) RTL_81XX   | 2.4 GHz   | Maybe?   | ?     | ?     |
-Realtek RTL8188EU/ETV   | r8188eu      | (A) RTL_81XX   | 2.4 GHz   | Maybe?   | ?     | ?     |
+Realtek RTL8188CUS      | rtl8192cu    | (A) RTL_81XX   | 2.4 GHz   | Yes      | ?     | ?     |
+Realtek RTL8188EU/ETV   | r8188eu      | (A) RTL_81XX   | 2.4 GHz   | No       | No    | No    | WEXT. See note 1
 Microchip ATWILC1000    | wilc1000     | BR2_PACKAGE_WILC1000_FIRMWARE | 2.4 GHz   | Yes      | No    |       |
 
 ## Firmware
