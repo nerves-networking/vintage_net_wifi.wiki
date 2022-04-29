@@ -1,22 +1,22 @@
 Device                  | Linux driver | Firmware       | Frequency | Soft AP? | WPA3? | Mesh? | Notes
  ---------------------- | ------------ | -------------- | --------- | -------- | ----- | ----- | ------
-Edimax EW7811Un         | rtl8192c     | (A) RTL_81XX   | 2.4 GHz   | Maybe?   |       |       | 
-TPLink WN725N           | r8188eu      | (A) RTL_81XX   | 2.4 GHz   | No       |       |       | 
+Edimax EW7811Un         | rtl8192c     | A: RTL_81XX    | 2.4 GHz   | Maybe?   |       |       | 
+TPLink WN725N           | r8188eu      | A: RTL_81XX    | 2.4 GHz   | No       |       |       | 
 Tenda W311MI            | mt7601u      |                | 2.4 GHz   | No       |       |       | 
 Tenda W311M             | mt7601u      |                | 2.4 GHz   | No       |       |       | 
 AmazonBasics            | mt7601u      |                | 2.4 GHz   | No       |       |       | 
 MCM Electronics RT5370  | rt2800usb    |                | 2.4 GHz   | Yes      |       |       | 
 CanaKit                 | rt2800usb    |                | 2.4 GHz   | Yes      |       |       | 
 TPLink Archer T2U       | ?            | ?              | 2.4/5 GHz | ?        |       |       | 
-Broadcom 43430 (RPi3B)  | brcmfmac     | (B)            | 2.4 GHz   | Yes      | No*   | No    | See note 2
-Broadcom 43455 (RPi3B+) | brcmfmac     | (B)            | 2.4/5 GHz | Yes      | No*   | No    | See note 2
-WiLink WL1835 (BBGW)    | wl18xx       | (A) TI_WL18XX  | 2.4 GHz   | ?        |       | Yes   | 
+Broadcom 43430 (RPi3B)  | brcmfmac     | B              | 2.4 GHz   | Yes      | No*   | No    | See note 2
+Broadcom 43455 (RPi3B+) | brcmfmac     | B              | 2.4/5 GHz | Yes      | No*   | No    | See note 2
+WiLink WL1835 (BBGW)    | wl18xx       | A:TI_WL18XX    | 2.4 GHz   | ?        |       | Yes   | 
 WiPi                    | rt2800usb    |                | 2.4 GHz   | Yes      |       |       | 
-GRiSP 2                 | r8188eu      | (A) RTL_81XX   | 2.4 GHz   | No       | No    | No    | WEXT. See note 1
-Realtek RTL8712U        | r8712u       | (A) RTL_87XX   | 2.4 GHz   | Maybe?   |       |       | 
-Realtek RTL8188CUS      | rtl8192cu    | (A) RTL_81XX   | 2.4 GHz   | Yes      | ?     | ?     |
-Realtek RTL8188EU/ETV   | r8188eu      | (A) RTL_81XX   | 2.4 GHz   | No       | No    | No    | WEXT. See note 1
-Microchip ATWILC1000    | wilc1000     | BR2_PACKAGE_WILC1000_FIRMWARE | 2.4 GHz   | Yes      | No    |       |
+GRiSP 2                 | r8188eu      | A:RTL_81XX     | 2.4 GHz   | No       | No    | No    | WEXT. See note 1
+Realtek RTL8712U        | r8712u       | A:RTL_87XX     | 2.4 GHz   | Maybe?   |       |       | 
+Realtek RTL8188CUS      | rtl8192cu    | A:RTL_81XX     | 2.4 GHz   | Yes      | ?     | ?     |
+Realtek RTL8188EU/ETV   | r8188eu      | A:RTL_81XX     | 2.4 GHz   | No       | No    | No    | WEXT. See note 1
+Microchip ATWILC1000    | wilc1000     | C:WILC1000_FIRMWARE | 2.4 GHz   | Yes      | No    |       |
 
 ## Firmware
 
@@ -44,6 +44,9 @@ Add the following to your `nerves_defconfig`:
 BR2_PACKAGE_RPI_DISTRO_FIRMWARE_NONFREE=y
 ```
 
+### "C" - Buildroot package
+
+Prepend `BR2_PACKAGE_` to get the option to add to your `nerves_defconfig`.
 ## Linux drivers
 
 The table above shows the module name for the WiFi drivers. This is what you'll see when you run `lsmod`. The following table maps those to Linux kernel options:
